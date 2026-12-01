@@ -13,8 +13,8 @@
 
 package com.manticoresearch.client;
 
-@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-08-26T06:17:44.794020417Z[Etc/UTC]", comments = "Generator version: 7.17.0")public class Configuration {
-    public static final String VERSION = "10.3.0";
+@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T09:24:29.936019406Z[Etc/UTC]", comments = "Generator version: 7.17.0")public class Configuration {
+    public static final String VERSION = "10.3.1";
 
     private static ApiClient defaultApiClient = new ApiClient();
 

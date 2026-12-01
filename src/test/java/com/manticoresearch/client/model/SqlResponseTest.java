@@ -65,4 +65,12 @@ public class SqlResponseTest {
         // TODO: test timedOut
     }
 
+    /**
+     * Test the property 'scroll'
+     */
+    @Test
+    public void scrollTest() {
+        // TODO: test scroll
+    }
+
 }

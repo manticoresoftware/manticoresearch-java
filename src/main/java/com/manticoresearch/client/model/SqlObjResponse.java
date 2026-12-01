@@ -33,10 +33,11 @@ import com.manticoresearch.client.JSON;
 @JsonPropertyOrder({
   SqlObjResponse.JSON_PROPERTY_HITS,
   SqlObjResponse.JSON_PROPERTY_TOOK,
-  SqlObjResponse.JSON_PROPERTY_TIMED_OUT
+  SqlObjResponse.JSON_PROPERTY_TIMED_OUT,
+  SqlObjResponse.JSON_PROPERTY_SCROLL
 })
 @JsonTypeName("sqlObjResponse")
-@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-08-26T06:17:44.794020417Z[Etc/UTC]", comments = "Generator version: 7.17.0")
+@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T09:24:29.936019406Z[Etc/UTC]", comments = "Generator version: 7.17.0")
 public class SqlObjResponse {
   public static final String JSON_PROPERTY_HITS = "hits";
   private Object hits;
@@ -46,6 +47,9 @@ public class SqlObjResponse {
 
   public static final String JSON_PROPERTY_TIMED_OUT = "timed_out";
   private Boolean timedOut;
+
+  public static final String JSON_PROPERTY_SCROLL = "scroll";
+  private String scroll;
 
   public SqlObjResponse() { 
   }
@@ -124,6 +128,31 @@ public class SqlObjResponse {
     this.timedOut = timedOut;
   }
 
+
+  public SqlObjResponse scroll(String scroll) {
+    this.scroll = scroll;
+    return this;
+  }
+
+  /**
+   * Scroll token to be used fo pagination
+   * @return scroll
+   */
+  @jakarta.annotation.Nullable
+  @JsonProperty(JSON_PROPERTY_SCROLL)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public String getScroll() {
+    return scroll;
+  }
+
+
+  @JsonProperty(JSON_PROPERTY_SCROLL)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+  public void setScroll(String scroll) {
+    this.scroll = scroll;
+  }
+
   /**
    * Return true if this sqlObjResponse object is equal to o.
    */
@@ -138,12 +167,13 @@ public class SqlObjResponse {
     SqlObjResponse sqlObjResponse = (SqlObjResponse) o;
     return Objects.equals(this.hits, sqlObjResponse.hits) &&
         Objects.equals(this.took, sqlObjResponse.took) &&
-        Objects.equals(this.timedOut, sqlObjResponse.timedOut);
+        Objects.equals(this.timedOut, sqlObjResponse.timedOut) &&
+        Objects.equals(this.scroll, sqlObjResponse.scroll);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(hits, took, timedOut);
+    return Objects.hash(hits, took, timedOut, scroll);
   }
 
   @Override
@@ -153,6 +183,7 @@ public class SqlObjResponse {
     sb.append("    hits: ").append(toIndentedString(hits)).append("\n");
     sb.append("    took: ").append(toIndentedString(took)).append("\n");
     sb.append("    timedOut: ").append(toIndentedString(timedOut)).append("\n");
+    sb.append("    scroll: ").append(toIndentedString(scroll)).append("\n");
     sb.append("}");
     return sb.toString();
   }
