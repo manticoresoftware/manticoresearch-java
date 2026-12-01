@@ -18,7 +18,7 @@ import java.util.Map;
 /**
  * Representing a Server configuration.
  */
-@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T09:24:29.936019406Z[Etc/UTC]", comments = "Generator version: 7.17.0")public class ServerConfiguration {
+@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T09:51:12.218479819Z[Etc/UTC]", comments = "Generator version: 7.17.0")public class ServerConfiguration {
     public String URL;
     public String description;
     public Map<String, ServerVariable> variables;

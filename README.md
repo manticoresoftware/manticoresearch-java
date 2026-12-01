@@ -1,12 +1,12 @@
 # Manticore Java client
 
-❗ WARNING: this is a development version of the client. The latest release's readme is https://github.com/manticoresoftware/manticoresearch-java/tree/10.3.1
+❗ WARNING: this is a development version of the client. The latest release's readme is https://github.com/manticoresoftware/manticoresearch-java/tree/10.2.0
 
 Manticore Search Client
 
 - API version: 10.3.1
 
-- Build date: 2026-12-01T09:24:29.936019406Z[Etc/UTC]
+- Build date: 2026-12-01T09:51:12.218479819Z[Etc/UTC]
 
 ## Requirements
 

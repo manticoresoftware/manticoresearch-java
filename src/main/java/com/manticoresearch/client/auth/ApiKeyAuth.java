@@ -20,7 +20,7 @@ import java.net.URI;
 import java.util.Map;
 import java.util.List;
 
-@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T09:24:29.936019406Z[Etc/UTC]", comments = "Generator version: 7.17.0")public class ApiKeyAuth implements Authentication {
+@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T09:51:12.218479819Z[Etc/UTC]", comments = "Generator version: 7.17.0")public class ApiKeyAuth implements Authentication {
   private final String location;
   private final String paramName;
 

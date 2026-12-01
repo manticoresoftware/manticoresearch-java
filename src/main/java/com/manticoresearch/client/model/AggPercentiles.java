@@ -40,7 +40,7 @@ import com.manticoresearch.client.JSON;
   AggPercentiles.JSON_PROPERTY_TDIGEST
 })
 @JsonTypeName("aggPercentiles")
-@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T09:24:29.936019406Z[Etc/UTC]", comments = "Generator version: 7.17.0")
+@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T09:51:12.218479819Z[Etc/UTC]", comments = "Generator version: 7.17.0")
 public class AggPercentiles {
   public static final String JSON_PROPERTY_FIELD = "field";
   private String field;
